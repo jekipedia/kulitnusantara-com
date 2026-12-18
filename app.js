@@ -13,21 +13,22 @@ const PRESET = {
   },
   "model": "store",
   "theme": "default",
-  "colorTheme": "gum",
+  "colorTheme": "green-bliss",
+  "colorMode": "dark",
   "site": {
     "name": "kulitnusantara.com",
     "locale": "id",
-    "tagline": "Kerajinan kulit asli buatan pengrajin lokal Bandung.",
+    "tagline": "Kerajinan kulit asli buatan pengrajin lokal Indonesia.",
     "seo": {
-      "title": "Kulit Nusantara - Kerajinan Kulit Asli Bandung",
-      "description": "Dompet, sepatu, dan ikat pinggang kulit asli buatan pengrajin lokal Bandung. Jahitan rapi, bahan pilihan, harga wajar.",
+      "title": "Kulit Nusantara — Kerajinan Kulit Asli Pengrajin Lokal",
+      "description": "Dompet, sepatu, dan ikat pinggang kulit asli buatan pengrajin lokal. Bahan pilihan, jahitan rapi, dikirim dari Bandung ke seluruh Indonesia.",
       "keywords": [
         "kerajinan kulit",
-        "kulit asli",
-        "dompet kulit",
+        "dompet kulit asli",
         "sepatu kulit",
         "ikat pinggang kulit",
-        "Bandung"
+        "pengrajin lokal",
+        "Kulit Nusantara"
       ]
     }
   },
@@ -58,10 +59,6 @@ const PRESET = {
                 "href": "/produk"
               },
               {
-                "label": "Detail Produk",
-                "href": "/produk/:id"
-              },
-              {
                 "label": "Keranjang",
                 "href": "/keranjang"
               },
@@ -75,13 +72,13 @@ const PRESET = {
         "section#hero": {
           "content": {
             "p.eyebrow": {
-              "content": "Kerajinan kulit asli - Bandung"
+              "content": "Kerajinan kulit asli"
             },
             "h1.title": {
-              "content": "Kerajinan Kulit Asli Buatan Pengrajin Lokal"
+              "content": "Kulit asli, karya tangan pengrajin Nusantara"
             },
             "p.description": {
-              "content": "Kulit Nusantara menghadirkan dompet, sepatu, dan ikat pinggang kulit asli yang dikerjakan dengan teliti oleh pengrajin Bandung. Bahan pilihan, jahitan kuat, dan karakter yang makin indah seiring waktu."
+              "content": "Kulit Nusantara menghadirkan dompet, sepatu, dan ikat pinggang kulit asli yang dikerjakan langsung oleh pengrajin lokal. Bahan pilihan, jahitan rapi, dan bentuk yang awet dipakai setiap hari."
             },
             "img.media": {
               "attrs": {
@@ -95,7 +92,7 @@ const PRESET = {
                   "attrs": {
                     "href": "/produk"
                   },
-                  "content": "Belanja Sekarang"
+                  "content": "Lihat koleksi"
                 }
               }
             }
@@ -114,23 +111,23 @@ const PRESET = {
               },
               "content": [
                 {
-                  "title": "Kulit Asli Pilihan",
-                  "desc": "Kami memakai kulit sapi asli dengan ketebalan dan tekstur yang dipilih satu per satu, bukan kulit sintetis.",
+                  "title": "Kulit asli pilihan",
+                  "desc": "Kami memilih kulit berkualitas dari penyamakan terpercaya agar setiap produk kuat, nyaman, dan menua dengan indah.",
                   "image": ""
                 },
                 {
-                  "title": "Buatan Pengrajin Lokal",
-                  "desc": "Setiap produk dikerjakan oleh pengrajin di Bandung dengan teknik turun-temurun dan jahitan tangan yang rapi.",
+                  "title": "Dikerjakan tangan pengrajin lokal",
+                  "desc": "Setiap dompet, sepatu, dan ikat pinggang dijahit dan dirapikan oleh pengrajin berpengalaman, bukan produksi massal.",
                   "image": ""
                 },
                 {
-                  "title": "Dirancang untuk Sehari-hari",
-                  "desc": "Dompet, sepatu, dan ikat pinggang kami dibuat kuat, nyaman, dan fungsional tanpa mengikuti tren sesaat.",
+                  "title": "Jahitan rapi dan awet",
+                  "desc": "Detail jahitan dan potongan kami periksa satu per satu supaya produk siap menemani aktivitas harian Anda bertahun-tahun.",
                   "image": ""
                 },
                 {
-                  "title": "Harga Wajar, Kualitas Terjaga",
-                  "desc": "Kami memangkas perantara agar Anda mendapat kulit asli berkualitas dengan harga yang adil bagi pengrajin.",
+                  "title": "Dikirim dari Bandung",
+                  "desc": "Pesanan Anda dikemas dengan aman dari Jl. Braga, Bandung, dan dikirim ke seluruh Indonesia.",
                   "image": ""
                 }
               ]
@@ -140,7 +137,7 @@ const PRESET = {
         "section#faq": {
           "content": {
             "h2.title": {
-              "content": "Pertanyaan yang Sering Diajukan"
+              "content": "Pertanyaan yang sering diajukan"
             },
             "div#faq": {
               "builder": "accordion",
@@ -151,24 +148,20 @@ const PRESET = {
               },
               "content": [
                 {
-                  "title": "Apakah semua produk menggunakan kulit asli?",
-                  "description": "Ya. Kami hanya menjual produk berbahan kulit sapi asli. Kami memilih kulit dengan tekstur dan ketebalan yang sesuai untuk setiap jenis produk."
-                },
-                {
-                  "title": "Berapa lama pengiriman pesanan?",
-                  "description": "Pesanan diproses dalam 1-2 hari kerja. Pengiriman dikirim dari Bandung ke seluruh Indonesia dan biasanya tiba dalam 2-5 hari kerja tergantung lokasi."
-                },
-                {
-                  "title": "Apakah bisa pesan dalam jumlah banyak?",
-                  "description": "Bisa. Untuk pesanan keluarga, korporat, atau suvenir, hubungi kami melalui halo@kulitnusantara.com agar kami dapat menyesuaikan jumlah dan desain."
+                  "title": "Apakah semua produk benar-benar kulit asli?",
+                  "description": "Ya, seluruh dompet, sepatu, dan ikat pinggang kami dibuat dari kulit asli. Kami menyebutkan jenis kulit pada tiap produk agar Anda bisa memilih sesuai kebutuhan."
                 },
                 {
                   "title": "Bagaimana cara merawat produk kulit?",
-                  "description": "Cukup lap dengan kain lembut setelah dipakai dan oleskan pelembap kulit secara berkala. Jauhkan produk dari paparan air dan panas berlebih agar tetap awet."
+                  "description": "Cukup bersihkan dengan kain kering atau sedikit lembap, hindari terendam air, dan simpan di tempat kering. Beri pelembap kulit secara berkala agar tetap lentur."
                 },
                 {
-                  "title": "Apakah ukuran sepatu dan ikat pinggang bisa disesuaikan?",
-                  "description": "Kami menyediakan beberapa ukuran standar. Untuk ukuran khusus, silakan hubungi kami dan pengrajin akan menyesuaikan dengan ukuran Anda."
+                  "title": "Berapa lama pesanan sampai?",
+                  "description": "Pesanan diproses setelah pembayaran terkonfirmasi, lalu dikirim dari Bandung. Estimasi pengiriman tergantung layanan kurir dan kota tujuan Anda."
+                },
+                {
+                  "title": "Bisakah memesan dalam jumlah banyak atau desain khusus?",
+                  "description": "Bisa. Untuk pesanan jumlah banyak, sablon, atau ukuran khusus, silakan hubungi kami di halo@kulitnusantara.com agar bisa kami bantu rencanakan."
                 }
               ]
             }
@@ -177,10 +170,10 @@ const PRESET = {
         "section#cta": {
           "content": {
             "h2.title": {
-              "content": "Siap memiliki kulit asli buatan pengrajin lokal?"
+              "content": "Siap memiliki produk kulit asli?"
             },
             "p.description": {
-              "content": "Kunjungi toko kami di Jl. Braga No. 14, Bandung, atau belanja online dan kami kirimkan ke seluruh Indonesia."
+              "content": "Jelajahi koleksi dompet, sepatu, dan ikat pinggang kami, lalu pilih yang paling cocok untuk Anda atau untuk hadiah orang terdekat."
             },
             "div.actions": {
               "content": {
@@ -188,7 +181,7 @@ const PRESET = {
                   "attrs": {
                     "href": "/produk"
                   },
-                  "content": "Lihat Koleksi"
+                  "content": "Mulai belanja"
                 }
               }
             }
@@ -226,10 +219,6 @@ const PRESET = {
                 "href": "/produk"
               },
               {
-                "label": "Detail Produk",
-                "href": "/produk/:id"
-              },
-              {
                 "label": "Keranjang",
                 "href": "/keranjang"
               },
@@ -244,10 +233,8 @@ const PRESET = {
           "builder": "section",
           "isRoot": true,
           "content": [
-            {
-              "title": "Koleksi Kulit Nusantara",
-              "description": "Pilih dompet, sepatu, atau ikat pinggang yang dikerjakan langsung oleh pengrajin lokal Bandung. Setiap produk dibuat dari kulit sapi asli dengan jahitan yang kuat dan detail yang rapi."
-            }
+            {},
+            {}
           ]
         },
         "div#products": {
@@ -255,22 +242,20 @@ const PRESET = {
           "isRoot": true,
           "content": [
             {
-              "name": "Dompet Kulit Asli Braga",
-              "description": "Dompet lipat dua dari kulit sapi asli dengan jahitan tangan, enam slot kartu, dan ruang uang kertas yang lapang.",
-              "price": "Rp 245.000",
-              "image": ""
+              "id": "dompet-braga",
+              "title": "Dompet Braga",
+              "price": "185000",
+              "category": "Dompet",
+              "description": "Dompet kulit sapi asli, jahitan tangan.",
+              "imageUrl": "https://picsum.photos/seed/dompet/600/600"
             },
             {
-              "name": "Sepatu Kulit Asli Bandung",
-              "description": "Sepatu derby kulit asli dengan sol karet anti-selip, nyaman dipakai untuk kerja maupun acara santai.",
-              "price": "Rp 785.000",
-              "image": ""
-            },
-            {
-              "name": "Ikat Pinggang Kulit Asli",
-              "description": "Ikat pinggang kulit sapi tebal 3,5 cm dengan gesper kuningan, tersedia beberapa lubang untuk penyesuaian ukuran.",
-              "price": "Rp 185.000",
-              "image": ""
+              "id": "sepatu-priangan",
+              "title": "Sepatu Priangan",
+              "price": "420000",
+              "category": "Sepatu",
+              "description": "Sepatu kulit dengan sol karet.",
+              "imageUrl": "https://picsum.photos/seed/sepatu/600/600"
             }
           ]
         }
@@ -305,10 +290,6 @@ const PRESET = {
                 "href": "/produk"
               },
               {
-                "label": "Detail Produk",
-                "href": "/produk/:id"
-              },
-              {
                 "label": "Keranjang",
                 "href": "/keranjang"
               },
@@ -323,22 +304,17 @@ const PRESET = {
           "builder": "section",
           "isRoot": true,
           "content": [
-            {
-              "title": "Detail Produk",
-              "description": "Setiap produk Kulit Nusantara dibuat dengan tangan oleh pengrajin lokal. Warna dan tekstur kulit asli dapat sedikit berbeda untuk setiap potong, menjadikannya unik."
-            }
+            {},
+            {}
           ]
         },
         "div#product": {
           "builder": "product-detail",
           "isRoot": true,
           "content": [
-            {
-              "name": "Dompet Kulit Asli Braga",
-              "description": "Dompet lipat dua ini dibuat dari kulit sapi asli pilihan dan dijahit tangan untuk daya tahan maksimal. Dilengkapi enam slot kartu, dua ruang uang kertas, dan satu kantong koin berzipper. Pilihan tepat untuk penggunaan harian.",
-              "price": "Rp 245.000",
-              "image": ""
-            }
+            {},
+            {},
+            {}
           ]
         }
       },
@@ -372,10 +348,6 @@ const PRESET = {
                 "href": "/produk"
               },
               {
-                "label": "Detail Produk",
-                "href": "/produk/:id"
-              },
-              {
                 "label": "Keranjang",
                 "href": "/keranjang"
               },
@@ -390,20 +362,16 @@ const PRESET = {
           "builder": "section",
           "isRoot": true,
           "content": [
-            {
-              "title": "Keranjang Belanja",
-              "description": "Periksa kembali produk pilihan Anda sebelum melanjutkan ke pembayaran. Pastikan jumlah dan ukuran sudah sesuai."
-            }
+            {},
+            {}
           ]
         },
         "div#cart": {
           "builder": "table",
           "isRoot": true,
           "content": [
-            {
-              "title": "Keranjang Anda",
-              "description": "Produk yang Anda tambahkan akan tampil di sini. Anda dapat mengubah jumlah atau menghapus produk sebelum melanjutkan checkout."
-            }
+            {},
+            {}
           ]
         }
       },
@@ -437,10 +405,6 @@ const PRESET = {
                 "href": "/produk"
               },
               {
-                "label": "Detail Produk",
-                "href": "/produk/:id"
-              },
-              {
                 "label": "Keranjang",
                 "href": "/keranjang"
               },
@@ -455,10 +419,9 @@ const PRESET = {
           "builder": "section",
           "isRoot": true,
           "content": [
-            {
-              "title": "Checkout",
-              "description": "Lengkapi nama penerima, alamat pengiriman, dan nomor telepon yang dapat dihubungi. Setelah pesanan diterima, kami akan mengonfirmasi total pembayaran dan waktu pengiriman."
-            }
+            {},
+            {},
+            {}
           ]
         },
         "div#checkout": {
@@ -484,17 +447,25 @@ const PRESET = {
     {
       "id": "content",
       "sheet": "content",
-      "endpoint": "https://script.google.com/macros/s/AKfycbwgwsUIKeotGYs09O6zpwBQXtkRSencnddvFKs1G09VmuFXf6dafi7_bsWUVe5CcnA1Uw/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxCHQs9uwAytZ5gqgkEug4RscnH_uEirFiOgLURQmzNPMNhsYre-RRMUbJUN30GZVzqtQ/exec",
       "params": {
-        "apiKey": "CMSa1D3B7t-gXpS8CsMrcRL5lg05gIT58vLX"
+        "apiKey": "CMSjncmlcPS2uRIETtZLPnFYHRrAGuoOSZ6s"
       }
     },
     {
       "id": "homepage",
       "sheet": "homepage",
-      "endpoint": "https://script.google.com/macros/s/AKfycbwgwsUIKeotGYs09O6zpwBQXtkRSencnddvFKs1G09VmuFXf6dafi7_bsWUVe5CcnA1Uw/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxCHQs9uwAytZ5gqgkEug4RscnH_uEirFiOgLURQmzNPMNhsYre-RRMUbJUN30GZVzqtQ/exec",
       "params": {
-        "apiKey": "CMSa1D3B7t-gXpS8CsMrcRL5lg05gIT58vLX"
+        "apiKey": "CMSjncmlcPS2uRIETtZLPnFYHRrAGuoOSZ6s"
+      }
+    },
+    {
+      "id": "products",
+      "sheet": "products",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxCHQs9uwAytZ5gqgkEug4RscnH_uEirFiOgLURQmzNPMNhsYre-RRMUbJUN30GZVzqtQ/exec",
+      "params": {
+        "apiKey": "CMSjncmlcPS2uRIETtZLPnFYHRrAGuoOSZ6s"
       }
     }
   ],
@@ -512,12 +483,9 @@ const PRESET = {
       "address-kecamatan": "2037",
       "address-kelurahan": "27380",
       "address-kodepos": "16670",
-      "confirmation": true,
-      "detail-product": [
-        {}
-      ]
+      "confirmation": true
     },
-    "generatedAt": "2026-12-18T00:17:19.293Z"
+    "generatedAt": "2026-12-18T23:41:48.847Z"
   }
 };
 
@@ -621,6 +589,25 @@ async function homepageHydrate(page, plan, http, query) {
   homepageApply(page, plan, payload.data);
 }
 
+/** Fills one catalogue list node from its Sheet; baked rows stay on failure/empty. */
+async function catalogueHydrate(pages, specs, http) {
+  if (!http || !Array.isArray(specs)) return;
+  for (const spec of specs) {
+    let payload;
+    try {
+      payload = await http.get(spec.query);
+    } catch (error) {
+      console.warn("[catalogue]", spec.query && spec.query.sheetName, error);
+      continue;
+    }
+    if (!payload || payload.success === false || !Array.isArray(payload.data) || !payload.data.length) continue;
+    const page = pages[spec.route];
+    const node = page && page[spec.node];
+    if (!node || typeof node !== "object") continue;
+    node.content = spec.shape === "items" ? { items: payload.data } : spec.shape === "data" ? { data: payload.data } : payload.data;
+  }
+}
+
 
 const assets = {
   modules: {
@@ -656,17 +643,32 @@ registry.register("carousel", () => ({ path: "@aio-ui/carousel" }));
 registry.register("form", (data) => { const payload = data?.content ?? data; return { path: "@aio-ui/form", export: "FormBuilder", config: payload?.config, schema: payload?.schema ?? payload, modules: [{ id: "calculation", path: "@aio-ui/form/calculation-adapter", export: "calculationFormAdapter" }, { id: "cascade", path: "@aio-ui/form/cascade-adapter", export: "cascadeFormAdapter" }, { id: "input", path: "@aio-ui/form", export: "inputFormAdapter" }, { id: "message", path: "@aio-ui/message", export: "messageFormAdapter" }, { id: "multistep", path: "@aio-ui/form/multistep-adapter", export: "multistepFormAdapter" }, { id: "validation", path: "@aio-ui/form/validation-adapter", export: "validationFormAdapter" }] }; });
 registry.register("menu", () => ({ path: "@aio-ui/menu" }));
 registry.register("message", () => ({ path: "@aio-ui/message" }));
-registry.register("product-card-grid", () => ({ path: "@aio-ui/product" }));
-registry.register("product-detail", () => ({ path: "@aio-ui/product" }));
+registry.register("product-card-grid", () => ({ path: "@aio-ui/product", export: "ProductGridBuilder" }));
+registry.register("product-detail", () => ({ path: "@aio-ui/product", export: "ProductDetailBuilder" }));
 registry.register("section", () => ({ path: "@aio-ui/section" }));
 registry.register("table", () => ({ path: "@aio-ui/table" }));
-const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMSa1D3B7t-gXpS8CsMrcRL5lg05gIT58vLX"};
-const HOMEPAGE_SEED = {"prefix":"aio:kulitnusantara-com:0.3.4:2026-12-18T00:17:19.293Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMSa1D3B7t-gXpS8CsMrcRL5lg05gIT58vLX"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uid":"h-001","component":"menu","name":"menu"},{"uid":"h-002","name":"hero","content":"h-002-c001, h-002-c002, h-002-c003, h-002-c004, h-002-c005"},{"uid":"h-002-c001","name":"eyebrow","text":"Kerajinan kulit asli - Bandung"},{"uid":"h-002-c002","name":"title","text":"Kerajinan Kulit Asli Buatan Pengrajin Lokal"},{"uid":"h-002-c003","name":"description","text":"Kulit Nusantara menghadirkan dompet, sepatu, dan ikat pinggang kulit asli yang dikerjakan dengan teliti oleh pengrajin Bandung. Bahan pilihan, jahitan kuat, dan karakter yang makin indah seiring waktu."},{"uid":"h-002-c004","name":"media"},{"uid":"h-002-c005","name":"actions","content":"h-002-c005-c001"},{"uid":"h-002-c005-c001","name":"action","text":"Belanja Sekarang"},{"uid":"h-003","name":"benefits","content":"h-003-c001, h-003-c002"},{"uid":"h-003-c001","name":"eyebrow","text":"Kenapa Kulit Nusantara"},{"uid":"h-003-c002","component":"carousel","name":"benefits","content":"h-003-c002-gc001, h-003-c002-gc002, h-003-c002-gc003, h-003-c002-gc004"},{"uid":"h-003-c002-gc001","component":"carousel","name":"Kulit Asli Pilihan","text":"Kami memakai kulit sapi asli dengan ketebalan dan tekstur yang dipilih satu per satu, bukan kulit sintetis."},{"uid":"h-003-c002-gc002","component":"carousel","name":"Buatan Pengrajin Lokal","text":"Setiap produk dikerjakan oleh pengrajin di Bandung dengan teknik turun-temurun dan jahitan tangan yang rapi."},{"uid":"h-003-c002-gc003","component":"carousel","name":"Dirancang untuk Sehari-hari","text":"Dompet, sepatu, dan ikat pinggang kami dibuat kuat, nyaman, dan fungsional tanpa mengikuti tren sesaat."},{"uid":"h-003-c002-gc004","component":"carousel","name":"Harga Wajar, Kualitas Terjaga","text":"Kami memangkas perantara agar Anda mendapat kulit asli berkualitas dengan harga yang adil bagi pengrajin."},{"uid":"h-004","name":"faq","content":"h-004-c001, h-004-c002"},{"uid":"h-004-c001","name":"title","text":"Pertanyaan yang Sering Diajukan"},{"uid":"h-004-c002","component":"accordion","name":"faq","content":"h-004-c002-gc001, h-004-c002-gc002, h-004-c002-gc003, h-004-c002-gc004, h-004-c002-gc005"},{"uid":"h-004-c002-gc001","component":"accordion","name":"Apakah semua produk menggunakan kulit asli?","text":"Ya. Kami hanya menjual produk berbahan kulit sapi asli. Kami memilih kulit dengan tekstur dan ketebalan yang sesuai untuk setiap jenis produk."},{"uid":"h-004-c002-gc002","component":"accordion","name":"Berapa lama pengiriman pesanan?","text":"Pesanan diproses dalam 1-2 hari kerja. Pengiriman dikirim dari Bandung ke seluruh Indonesia dan biasanya tiba dalam 2-5 hari kerja tergantung lokasi."},{"uid":"h-004-c002-gc003","component":"accordion","name":"Apakah bisa pesan dalam jumlah banyak?","text":"Bisa. Untuk pesanan keluarga, korporat, atau suvenir, hubungi kami melalui halo@kulitnusantara.com agar kami dapat menyesuaikan jumlah dan desain."},{"uid":"h-004-c002-gc004","component":"accordion","name":"Bagaimana cara merawat produk kulit?","text":"Cukup lap dengan kain lembut setelah dipakai dan oleskan pelembap kulit secara berkala. Jauhkan produk dari paparan air dan panas berlebih agar tetap awet."},{"uid":"h-004-c002-gc005","component":"accordion","name":"Apakah ukuran sepatu dan ikat pinggang bisa disesuaikan?","text":"Kami menyediakan beberapa ukuran standar. Untuk ukuran khusus, silakan hubungi kami dan pengrajin akan menyesuaikan dengan ukuran Anda."},{"uid":"h-005","name":"cta","content":"h-005-c001, h-005-c002, h-005-c003"},{"uid":"h-005-c001","name":"title","text":"Siap memiliki kulit asli buatan pengrajin lokal?"},{"uid":"h-005-c002","name":"description","text":"Kunjungi toko kami di Jl. Braga No. 14, Bandung, atau belanja online dan kami kirimkan ke seluruh Indonesia."},{"uid":"h-005-c003","name":"actions","content":"h-005-c003-c001"},{"uid":"h-005-c003-c001","name":"action","text":"Lihat Koleksi"}],"fields":[{"title":"uid","type":"text"},{"title":"component","type":"text"},{"title":"name","type":"text"},{"title":"text","type":"textarea"},{"title":"imageUrl","type":"url"},{"title":"content","type":"textarea"},{"title":"timestamp","type":"text"}],"meta":{"totalItems":28,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
+const HOMEPAGE_SEED = {"prefix":"aio:kulitnusantara-com:0.3.4:2026-12-18T23:41:48.847Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMSjncmlcPS2uRIETtZLPnFYHRrAGuoOSZ6s"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uid":"h-001","component":"menu","name":"menu"},{"uid":"h-002","name":"hero","content":"h-002-c001, h-002-c002, h-002-c003, h-002-c004, h-002-c005"},{"uid":"h-002-c001","name":"eyebrow","text":"Kerajinan kulit asli"},{"uid":"h-002-c002","name":"title","text":"Kulit asli, karya tangan pengrajin Nusantara"},{"uid":"h-002-c003","name":"description","text":"Kulit Nusantara menghadirkan dompet, sepatu, dan ikat pinggang kulit asli yang dikerjakan langsung oleh pengrajin lokal. Bahan pilihan, jahitan rapi, dan bentuk yang awet dipakai setiap hari."},{"uid":"h-002-c004","name":"media"},{"uid":"h-002-c005","name":"actions","content":"h-002-c005-c001"},{"uid":"h-002-c005-c001","name":"action","text":"Lihat koleksi"},{"uid":"h-003","name":"benefits","content":"h-003-c001, h-003-c002"},{"uid":"h-003-c001","name":"eyebrow","text":"Kenapa Kulit Nusantara"},{"uid":"h-003-c002","component":"carousel","name":"benefits","content":"h-003-c002-gc001, h-003-c002-gc002, h-003-c002-gc003, h-003-c002-gc004"},{"uid":"h-003-c002-gc001","component":"carousel","name":"Kulit asli pilihan","text":"Kami memilih kulit berkualitas dari penyamakan terpercaya agar setiap produk kuat, nyaman, dan menua dengan indah."},{"uid":"h-003-c002-gc002","component":"carousel","name":"Dikerjakan tangan pengrajin lokal","text":"Setiap dompet, sepatu, dan ikat pinggang dijahit dan dirapikan oleh pengrajin berpengalaman, bukan produksi massal."},{"uid":"h-003-c002-gc003","component":"carousel","name":"Jahitan rapi dan awet","text":"Detail jahitan dan potongan kami periksa satu per satu supaya produk siap menemani aktivitas harian Anda bertahun-tahun."},{"uid":"h-003-c002-gc004","component":"carousel","name":"Dikirim dari Bandung","text":"Pesanan Anda dikemas dengan aman dari Jl. Braga, Bandung, dan dikirim ke seluruh Indonesia."},{"uid":"h-004","name":"faq","content":"h-004-c001, h-004-c002"},{"uid":"h-004-c001","name":"title","text":"Pertanyaan yang sering diajukan"},{"uid":"h-004-c002","component":"accordion","name":"faq","content":"h-004-c002-gc001, h-004-c002-gc002, h-004-c002-gc003, h-004-c002-gc004"},{"uid":"h-004-c002-gc001","component":"accordion","name":"Apakah semua produk benar-benar kulit asli?","text":"Ya, seluruh dompet, sepatu, dan ikat pinggang kami dibuat dari kulit asli. Kami menyebutkan jenis kulit pada tiap produk agar Anda bisa memilih sesuai kebutuhan."},{"uid":"h-004-c002-gc002","component":"accordion","name":"Bagaimana cara merawat produk kulit?","text":"Cukup bersihkan dengan kain kering atau sedikit lembap, hindari terendam air, dan simpan di tempat kering. Beri pelembap kulit secara berkala agar tetap lentur."},{"uid":"h-004-c002-gc003","component":"accordion","name":"Berapa lama pesanan sampai?","text":"Pesanan diproses setelah pembayaran terkonfirmasi, lalu dikirim dari Bandung. Estimasi pengiriman tergantung layanan kurir dan kota tujuan Anda."},{"uid":"h-004-c002-gc004","component":"accordion","name":"Bisakah memesan dalam jumlah banyak atau desain khusus?","text":"Bisa. Untuk pesanan jumlah banyak, sablon, atau ukuran khusus, silakan hubungi kami di halo@kulitnusantara.com agar bisa kami bantu rencanakan."},{"uid":"h-005","name":"cta","content":"h-005-c001, h-005-c002, h-005-c003"},{"uid":"h-005-c001","name":"title","text":"Siap memiliki produk kulit asli?"},{"uid":"h-005-c002","name":"description","text":"Jelajahi koleksi dompet, sepatu, dan ikat pinggang kami, lalu pilih yang paling cocok untuk Anda atau untuk hadiah orang terdekat."},{"uid":"h-005-c003","name":"actions","content":"h-005-c003-c001"},{"uid":"h-005-c003-c001","name":"action","text":"Mulai belanja"}],"fields":[{"title":"uid","type":"text"},{"title":"component","type":"text"},{"title":"name","type":"text"},{"title":"text","type":"textarea"},{"title":"imageUrl","type":"url"},{"title":"content","type":"textarea"},{"title":"timestamp","type":"text"}],"meta":{"totalItems":27,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}},{"query":{"sheetName":"products","limit":100,"apiKey":"CMSjncmlcPS2uRIETtZLPnFYHRrAGuoOSZ6s"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"id":"dompet-braga","title":"Dompet Braga","price":"185000","category":"Dompet","description":"Dompet kulit sapi asli, jahitan tangan.","imageUrl":"https://picsum.photos/seed/dompet/600/600"},{"id":"sepatu-priangan","title":"Sepatu Priangan","price":"420000","category":"Sepatu","description":"Sepatu kulit dengan sol karet.","imageUrl":"https://picsum.photos/seed/sepatu/600/600"}],"fields":[{"title":"id","type":"text"},{"title":"title","type":"text"},{"title":"price","type":"number"},{"title":"category","type":"text"},{"title":"description","type":"textarea"},{"title":"imageUrl","type":"url"}],"meta":{"totalItems":2,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
 homepageSeed(HOMEPAGE_SEED);
-const CACHE_PREFIX = "aio:kulitnusantara-com:0.3.4:2026-12-18T00:17:19.293Z";
+const CACHE_PREFIX = "aio:kulitnusantara-com:0.3.4:2026-12-18T23:41:48.847Z";
+const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMSjncmlcPS2uRIETtZLPnFYHRrAGuoOSZ6s"};
+const CATALOGUE_PLAN = {"route":"produk","node":"div#products","shape":"list","query":{"sheetName":"products","limit":100,"apiKey":"CMSjncmlcPS2uRIETtZLPnFYHRrAGuoOSZ6s"}};
 const httpService = new HttpService({ url: PRESET.data[0].endpoint, cacheEnabled: true, cachePrefix: CACHE_PREFIX, cacheTtlDays: 1, delay: 0 });
+const DETAIL_PLAN = {"route":"produk","node":"div#products","page":"/produk/:id","detail":"div#product","shape":"record","key":"id","open":"config"};
 
-const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
+/** A page's hash route: its path without slashes ('/produk' to 'produk'); home falls back to its id. */
+const pageRoute = (page) => (String(page.route || "").split("/").filter(Boolean).join("/") || page.id).toLowerCase();
+// A template page ('/produk/:id') is cloned per record at runtime and never answers a route on
+// its own, so it stays out of the page map; every other key is the router's normalised form.
+const pages = Object.fromEntries(
+  PRESET.pages.filter((page) => !pageRoute(page).includes(":")).map((page) => [pageRoute(page), page.content]),
+);
+// Menu links route through the hash router: the menu builder's default onNavigate reports
+// every link as already handled by the host, so its click handler stops before navigating.
+const wireMenu = (content) => {
+  const menu = content && content["div#menu"];
+  if (menu && menu.builder === "menu") menu.config = Object.assign({}, menu.config, { onNavigate: () => false });
+};
+PRESET.pages.forEach((page) => wireMenu(page.content));
 
 /**
  * The home page AST is already straight data in PRESET. The cache is seeded
@@ -924,22 +926,6 @@ const homepagePlan = [
     }
   },
   {
-    "uid": "h-004-c002-gc005",
-    "path": [
-      "section#faq",
-      "content",
-      "div#faq",
-      "content",
-      4
-    ],
-    "kind": "item",
-    "fields": {
-      "name": "title",
-      "text": "description",
-      "image": "image"
-    }
-  },
-  {
     "uid": "h-005",
     "path": [
       "section#cta"
@@ -986,6 +972,7 @@ const homepagePlan = [
   }
 ];
 const homepageReady = homepageHydrate(pages[HOMEPAGE_PAGE_ID], homepagePlan, httpService, HOMEPAGE_QUERY);
+const catalogueReady = catalogueHydrate(pages, CATALOGUE_PLAN, httpService);
 
 
 /**
@@ -1004,7 +991,7 @@ const pageDefinitions = [
     ]
   },
   {
-    "route": "catalog",
+    "route": "produk",
     "requires": [
       "menu",
       "product-card-grid",
@@ -1012,7 +999,7 @@ const pageDefinitions = [
     ]
   },
   {
-    "route": "product",
+    "route": "produk/:id",
     "requires": [
       "menu",
       "product-detail",
@@ -1020,7 +1007,7 @@ const pageDefinitions = [
     ]
   },
   {
-    "route": "cart",
+    "route": "keranjang",
     "requires": [
       "menu",
       "section",
@@ -1071,21 +1058,123 @@ function mount(owner) {
 }
 PRESET.pages.forEach((page) => mount(page.content));
 
-const app = new AioApp({
-  container: document.querySelector("#app"),
-  defaultRoute: PRESET.pages[0]?.id,
-  theme: PRESET.theme,
-  source: { pages },
-});
+class SiteRouter extends HashRouter {
+  parseUrlHash() {
+    const [path, query] = window.location.hash.split("?");
+    const theme = new URLSearchParams(query || "").get("theme")
+      || this._normalizeTheme(localStorage.getItem("active_theme")) || this.currentThemeId || "default";
+    const route = this._path(path);
+    if (!route) return this.redirect(this.defaultRoute, theme);
+    if (!pages[route]) return this._miss(route, theme);
+    this.currentThemeId = theme;
+    localStorage.setItem("active_theme", theme);
+    return { route, theme, fragment: "" };
+  }
 
-pageDefinitions.forEach((definition) => app.registerPage(definition));
+  navigate(routeId, themeId, fragmentId = "") {
+    const route = this._path(routeId);
+    const theme = this._normalizeTheme(themeId) || this.currentThemeId || "default";
+    if (!pages[route]) return this._miss(route, theme);
+    const state = { route, theme, fragment: String(fragmentId || "").replace(/^#/, "") };
+    this.currentThemeId = theme;
+    localStorage.setItem("active_theme", theme);
+    window.history.pushState(null, "", this._buildHash(state));
+    this.onRouteChanged(state);
+  }
 
-app
-  .registerModule(registry)
-  .registerModule(HashRouter)
-  .registerModule(DOMRenderer)
-  .registerModule(httpService)
-  .registerModule(AnimationsService);
+  /** Hash path → route key; lower case, as AioApp normalises every route key. */
+  _path(value) {
+    const raw = String(value || "").trim().replace(/^#/, "");
+    let decoded = raw;
+    try { decoded = decodeURIComponent(raw); } catch (error) { /* keep the raw path */ }
+    return decoded.split("/").filter(Boolean).join("/").toLowerCase();
+  }
+
+  /** Unknown route: a stale detail link lands on its list, a bare anchor scrolls the default page. */
+  _miss(route, theme) {
+    const base = route.split("/")[0];
+    const target = route.includes("/") && pages[base] ? base : this.defaultRoute;
+    return this.redirect(target, theme, route.includes("/") ? "" : route);
+  }
+}
+
+/** The article builder reads fields the Sheet headers spell differently. */
+function detailRecord(row, id) {
+  return Object.assign({}, row, {
+    slug: row.slug || id,
+    thumbnail: row.thumbnail || row.imageUrl || "",
+    largeCover: row.largeCover || row.imageUrl || "",
+    body: row.body || row.description || "",
+  });
+}
+
+function detailPages(pages, preset, plan) {
+  if (!plan) return;
+  const list = pages[plan.route];
+  const node = list && list[plan.node];
+  if (!node) return;
+  const rows = Array.isArray(node.content) ? node.content : (node.content && (node.content.data || node.content.items)) || [];
+  if (!Array.isArray(rows) || !rows.length) return;
+  const template = (preset.pages || []).find((page) => page.route === plan.page);
+  if (!template) return;
+  if (plan.open === "actions") {
+    const id = String(plan.node || "").split("#")[1];
+    const styleId = "bridge-actions-" + id;
+    if (id && !document.getElementById(styleId)) {
+      const style = document.createElement("style");
+      style.id = styleId;
+      // The grid paints its caption over the item, so the action row needs to sit above it.
+      style.textContent = "#" + id + " .item .actions { position: relative; z-index: 2; }";
+      document.head.appendChild(style);
+    }
+  }
+  if (plan.open === "config") {
+    node.config = Object.assign({}, node.config, {
+      onOpen: (record) => {
+        location.hash = "/" + plan.route + "/" + encodeURIComponent(String((record && record[plan.key]) || ""));
+      },
+    });
+  }
+  rows.forEach((row) => {
+    const id = String((row && (row[plan.key] || row.id)) || "").trim();
+    if (!id) return;
+    // The article builder reads fields the Sheet headers spell differently, and the list row is
+    // where it reads: the aliases go on the row the emitted app owns, never back to the Sheet.
+    if (plan.shape === "data") {
+      row.slug = row.slug || id;
+      row.thumbnail = row.thumbnail || row.imageUrl || "";
+    }
+    const content = JSON.parse(JSON.stringify(template.content));
+    const target = content[plan.detail];
+    if (!target) return;
+    if (plan.shape === "record") {
+      target.content = Object.assign({}, row);
+      target.config = Object.assign({}, target.config, { onBack: () => { location.hash = "/" + plan.route; } });
+    } else {
+      target.content = { data: [detailRecord(row, id)] };
+      target.config = Object.assign({}, target.config, { initialView: "detail", initialSlug: id, recommendation: 0 });
+    }
+    wireMenu(content);
+    pages[plan.route + "/" + id.toLowerCase()] = content;
+    if (plan.open === "actions" && !row.actions) {
+      const href = "/" + plan.route + "/" + encodeURIComponent(id);
+      row.actions = [{
+        label: "Detail",
+        href,
+        // The grid opens its lightbox from the item's own click; this stops the bubble so the
+        // route change is the only thing that happens.
+        onClick: (event) => { event.preventDefault(); event.stopPropagation(); location.hash = href; },
+      }];
+    }
+  });
+  // product-card-grid writes '/' + imageUrl, so a scheme would become '/https://…'. The list
+  // rows get the scheme stripped ('//host/…' is already absolute); the detail copy keeps the URL.
+  if (plan.open === "config" && Array.isArray(node.content)) {
+    node.content = node.content.map((row) => Object.assign({}, row, {
+      imageUrl: String((row && row.imageUrl) || "").replace(/^https?:/i, ""),
+    }));
+  }
+}
 
 /**
  * One preload pass before the first paint.
@@ -1098,6 +1187,24 @@ app
 const requiredComponents = [...new Set(pageDefinitions.flatMap((definition) => definition.requires))];
 await registry.load(requiredComponents);
 await homepageReady;
+await catalogueReady;
+detailPages(pages, PRESET, DETAIL_PLAN);
+
+const app = new AioApp({
+  container: document.querySelector("#app"),
+  defaultRoute: PRESET.pages[0] ? pageRoute(PRESET.pages[0]) : undefined,
+  theme: PRESET.theme,
+  source: { pages },
+});
+
+pageDefinitions.forEach((definition) => app.registerPage(definition));
+
+app
+  .registerModule(registry)
+  .registerModule(SiteRouter)
+  .registerModule(DOMRenderer)
+  .registerModule(httpService)
+  .registerModule(AnimationsService);
 
 document.addEventListener("click", (event) => {
   const target = event.target;
