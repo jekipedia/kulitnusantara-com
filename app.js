@@ -13,21 +13,21 @@ const PRESET = {
   },
   "model": "store",
   "theme": "default",
-  "colorTheme": "green-bliss",
+  "colorTheme": "gum",
   "site": {
     "name": "kulitnusantara.com",
     "locale": "id",
-    "tagline": "Kerajinan kulit asli buatan pengrajin lokal, dari dompet hingga sepatu.",
+    "tagline": "Kerajinan kulit asli buatan pengrajin lokal Bandung.",
     "seo": {
-      "title": "Kulit Nusantara — Kerajinan Kulit Asli Buatan Pengrajin Lokal",
-      "description": "Kulit Nusantara menjual dompet, sepatu, dan ikat pinggang kulit asli buatan pengrajin lokal. Kualitas terjaga, harga wajar.",
+      "title": "Kulit Nusantara - Kerajinan Kulit Asli Bandung",
+      "description": "Dompet, sepatu, dan ikat pinggang kulit asli buatan pengrajin lokal Bandung. Jahitan rapi, bahan pilihan, harga wajar.",
       "keywords": [
         "kerajinan kulit",
-        "dompet kulit asli",
+        "kulit asli",
+        "dompet kulit",
         "sepatu kulit",
         "ikat pinggang kulit",
-        "pengrajin lokal",
-        "produk lokal"
+        "Bandung"
       ]
     }
   },
@@ -75,13 +75,13 @@ const PRESET = {
         "section#hero": {
           "content": {
             "p.eyebrow": {
-              "content": "Kerajinan Kulit Asli Nusantara"
+              "content": "Kerajinan kulit asli - Bandung"
             },
             "h1.title": {
-              "content": "Kulit Asli, Buatan Tangan Pengrajin Lokal"
+              "content": "Kerajinan Kulit Asli Buatan Pengrajin Lokal"
             },
             "p.description": {
-              "content": "Temukan dompet, sepatu, dan ikat pinggang kulit asli yang dikerjakan dengan teliti oleh pengrajin lokal. Setiap produk punya karakter, kuat dipakai sehari-hari, dan makin indah seiring waktu."
+              "content": "Kulit Nusantara menghadirkan dompet, sepatu, dan ikat pinggang kulit asli yang dikerjakan dengan teliti oleh pengrajin Bandung. Bahan pilihan, jahitan kuat, dan karakter yang makin indah seiring waktu."
             },
             "img.media": {
               "attrs": {
@@ -95,7 +95,7 @@ const PRESET = {
                   "attrs": {
                     "href": "/produk"
                   },
-                  "content": "Lihat Koleksi"
+                  "content": "Belanja Sekarang"
                 }
               }
             }
@@ -110,27 +110,27 @@ const PRESET = {
               "builder": "carousel",
               "isRoot": true,
               "config": {
-                "animation": true
+                "animation": "slide"
               },
               "content": [
                 {
                   "title": "Kulit Asli Pilihan",
-                  "desc": "Kami memilih kulit berkualitas dari penyamakan lokal agar produk awet, lentur, dan nyaman dipakai setiap hari.",
+                  "desc": "Kami memakai kulit sapi asli dengan ketebalan dan tekstur yang dipilih satu per satu, bukan kulit sintetis.",
                   "image": ""
                 },
                 {
-                  "title": "Buatan Tangan Pengrajin Lokal",
-                  "desc": "Setiap jahitan dikerjakan dengan tangan oleh pengrajin berpengalaman, sehingga tiap potong produk unik dan teliti.",
+                  "title": "Buatan Pengrajin Lokal",
+                  "desc": "Setiap produk dikerjakan oleh pengrajin di Bandung dengan teknik turun-temurun dan jahitan tangan yang rapi.",
                   "image": ""
                 },
                 {
-                  "title": "Desain Klasik dan Awet",
-                  "desc": "Model sederhana yang tidak lekang waktu, cocok untuk aktivitas harian maupun acara formal.",
+                  "title": "Dirancang untuk Sehari-hari",
+                  "desc": "Dompet, sepatu, dan ikat pinggang kami dibuat kuat, nyaman, dan fungsional tanpa mengikuti tren sesaat.",
                   "image": ""
                 },
                 {
-                  "title": "Harga Adil untuk Semua",
-                  "desc": "Kami memberikan harga yang wajar bagi pembeli dan upah yang layak bagi pengrajin yang membuatnya.",
+                  "title": "Harga Wajar, Kualitas Terjaga",
+                  "desc": "Kami memangkas perantara agar Anda mendapat kulit asli berkualitas dengan harga yang adil bagi pengrajin.",
                   "image": ""
                 }
               ]
@@ -151,24 +151,24 @@ const PRESET = {
               },
               "content": [
                 {
-                  "title": "Apakah semua produk terbuat dari kulit asli?",
-                  "description": "Ya. Kami hanya menjual produk dari kulit asli yang dipilih langsung dari penyamakan lokal, bukan kulit sintetis."
+                  "title": "Apakah semua produk menggunakan kulit asli?",
+                  "description": "Ya. Kami hanya menjual produk berbahan kulit sapi asli. Kami memilih kulit dengan tekstur dan ketebalan yang sesuai untuk setiap jenis produk."
                 },
                 {
-                  "title": "Berapa lama proses pengiriman?",
-                  "description": "Pesanan diproses dalam 1–2 hari kerja, lalu dikirim melalui kurir nasional. Estimasi tiba 2–5 hari kerja tergantung lokasi penerima."
+                  "title": "Berapa lama pengiriman pesanan?",
+                  "description": "Pesanan diproses dalam 1-2 hari kerja. Pengiriman dikirim dari Bandung ke seluruh Indonesia dan biasanya tiba dalam 2-5 hari kerja tergantung lokasi."
+                },
+                {
+                  "title": "Apakah bisa pesan dalam jumlah banyak?",
+                  "description": "Bisa. Untuk pesanan keluarga, korporat, atau suvenir, hubungi kami melalui halo@kulitnusantara.com agar kami dapat menyesuaikan jumlah dan desain."
                 },
                 {
                   "title": "Bagaimana cara merawat produk kulit?",
-                  "description": "Cukup bersihkan dengan kain lembut dan hindari paparan air berlebih. Oleskan pelembab khusus kulit secara berkala agar tetap lentur dan tidak kering."
+                  "description": "Cukup lap dengan kain lembut setelah dipakai dan oleskan pelembap kulit secara berkala. Jauhkan produk dari paparan air dan panas berlebih agar tetap awet."
                 },
                 {
-                  "title": "Apakah bisa pesan ukuran khusus?",
-                  "description": "Bisa. Untuk sepatu dan ikat pinggang, silakan hubungi kami di halo@kulitnusantara.com sebelum memesan agar ukurannya pas."
-                },
-                {
-                  "title": "Metode pembayaran apa yang tersedia?",
-                  "description": "Anda dapat membayar melalui transfer bank atau pembayaran daring yang tersedia di halaman checkout."
+                  "title": "Apakah ukuran sepatu dan ikat pinggang bisa disesuaikan?",
+                  "description": "Kami menyediakan beberapa ukuran standar. Untuk ukuran khusus, silakan hubungi kami dan pengrajin akan menyesuaikan dengan ukuran Anda."
                 }
               ]
             }
@@ -177,10 +177,10 @@ const PRESET = {
         "section#cta": {
           "content": {
             "h2.title": {
-              "content": "Siap Memilih Kulit Asli Favoritmu?"
+              "content": "Siap memiliki kulit asli buatan pengrajin lokal?"
             },
             "p.description": {
-              "content": "Jelajahi koleksi dompet, sepatu, dan ikat pinggang kami, atau hubungi pengrajin kami untuk pertanyaan tentang bahan dan ukuran."
+              "content": "Kunjungi toko kami di Jl. Braga No. 14, Bandung, atau belanja online dan kami kirimkan ke seluruh Indonesia."
             },
             "div.actions": {
               "content": {
@@ -188,7 +188,7 @@ const PRESET = {
                   "attrs": {
                     "href": "/produk"
                   },
-                  "content": "Mulai Belanja"
+                  "content": "Lihat Koleksi"
                 }
               }
             }
@@ -245,8 +245,8 @@ const PRESET = {
           "isRoot": true,
           "content": [
             {
-              "title": "Koleksi Kerajinan Kulit Nusantara",
-              "description": "Dompet, sepatu, dan ikat pinggang kulit asli buatan pengrajin lokal. Pilih yang sesuai kebutuhanmu, semuanya dikerjakan dengan jahitan tangan yang rapi."
+              "title": "Koleksi Kulit Nusantara",
+              "description": "Pilih dompet, sepatu, atau ikat pinggang yang dikerjakan langsung oleh pengrajin lokal Bandung. Setiap produk dibuat dari kulit sapi asli dengan jahitan yang kuat dan detail yang rapi."
             }
           ]
         },
@@ -255,39 +255,21 @@ const PRESET = {
           "isRoot": true,
           "content": [
             {
-              "name": "Dompet Kulit Lipat Dua",
+              "name": "Dompet Kulit Asli Braga",
+              "description": "Dompet lipat dua dari kulit sapi asli dengan jahitan tangan, enam slot kartu, dan ruang uang kertas yang lapang.",
+              "price": "Rp 245.000",
+              "image": ""
+            },
+            {
+              "name": "Sepatu Kulit Asli Bandung",
+              "description": "Sepatu derby kulit asli dengan sol karet anti-selip, nyaman dipakai untuk kerja maupun acara santai.",
+              "price": "Rp 785.000",
+              "image": ""
+            },
+            {
+              "name": "Ikat Pinggang Kulit Asli",
+              "description": "Ikat pinggang kulit sapi tebal 3,5 cm dengan gesper kuningan, tersedia beberapa lubang untuk penyesuaian ukuran.",
               "price": "Rp 185.000",
-              "description": "Dompet kulit asli dengan dua lipatan, enam slot kartu, dan jahitan tangan yang kuat.",
-              "image": ""
-            },
-            {
-              "name": "Dompet Kulit Panjang",
-              "price": "Rp 215.000",
-              "description": "Dompet panjang ramping dengan ruang koin dan beberapa kompartemen kartu.",
-              "image": ""
-            },
-            {
-              "name": "Sepatu Kulit Oxford Pria",
-              "price": "Rp 675.000",
-              "description": "Sepatu kulit formal dengan sol karet anti selip, cocok untuk kerja dan acara resmi.",
-              "image": ""
-            },
-            {
-              "name": "Sepatu Kulit Casual Wanita",
-              "price": "Rp 595.000",
-              "description": "Sepatu kulit bergaya santai dengan bantalan lembut untuk pemakaian seharian.",
-              "image": ""
-            },
-            {
-              "name": "Ikat Pinggang Kulit Klasik",
-              "price": "Rp 165.000",
-              "description": "Ikat pinggang kulit asli dengan kepala gesper kuningan, tersedia dalam beberapa ukuran.",
-              "image": ""
-            },
-            {
-              "name": "Ikat Pinggang Kulit Anyam",
-              "price": "Rp 195.000",
-              "description": "Ikat pinggang dengan anyaman tangan yang lentur dan tampil kasual.",
               "image": ""
             }
           ]
@@ -343,7 +325,7 @@ const PRESET = {
           "content": [
             {
               "title": "Detail Produk",
-              "description": "Kenali bahan, ukuran, dan cara perawatan produk sebelum memesannya."
+              "description": "Setiap produk Kulit Nusantara dibuat dengan tangan oleh pengrajin lokal. Warna dan tekstur kulit asli dapat sedikit berbeda untuk setiap potong, menjadikannya unik."
             }
           ]
         },
@@ -352,20 +334,10 @@ const PRESET = {
           "isRoot": true,
           "content": [
             {
-              "title": "Kulit Asli Pilihan",
-              "description": "Produk dibuat dari kulit asli pilihan yang lentur, kuat, dan nyaman dipakai. Warna dan tekstur alami kulit membuat tiap produk sedikit berbeda."
-            },
-            {
-              "title": "Jahitan Tangan yang Rapi",
-              "description": "Setiap jahitan dikerjakan oleh pengrajin lokal berpengalaman sehingga konstruksinya kuat dan tahan lama."
-            },
-            {
-              "title": "Cara Perawatan",
-              "description": "Bersihkan dengan kain lembut, hindari air berlebih, dan oleskan pelembab kulit secara berkala agar tetap lentur."
-            },
-            {
-              "title": "Pengiriman dan Kemasan",
-              "description": "Produk dibungkus rapi dan aman sebelum dikirim melalui kurir nasional. Pesanan diproses dalam 1–2 hari kerja."
+              "name": "Dompet Kulit Asli Braga",
+              "description": "Dompet lipat dua ini dibuat dari kulit sapi asli pilihan dan dijahit tangan untuk daya tahan maksimal. Dilengkapi enam slot kartu, dua ruang uang kertas, dan satu kantong koin berzipper. Pilihan tepat untuk penggunaan harian.",
+              "price": "Rp 245.000",
+              "image": ""
             }
           ]
         }
@@ -420,7 +392,7 @@ const PRESET = {
           "content": [
             {
               "title": "Keranjang Belanja",
-              "description": "Periksa kembali produk pilihanmu sebelum melanjutkan ke checkout."
+              "description": "Periksa kembali produk pilihan Anda sebelum melanjutkan ke pembayaran. Pastikan jumlah dan ukuran sudah sesuai."
             }
           ]
         },
@@ -429,16 +401,8 @@ const PRESET = {
           "isRoot": true,
           "content": [
             {
-              "title": "Cek Ukuran dan Jumlah",
-              "description": "Pastikan ukuran sepatu atau panjang ikat pinggang sudah sesuai sebelum menyelesaikan pembayaran."
-            },
-            {
-              "title": "Kode Promo",
-              "description": "Punya kode promo? Masukkan di halaman checkout sebelum menyelesaikan pembayaran."
-            },
-            {
-              "title": "Butuh Bantuan?",
-              "description": "Hubungi kami di halo@kulitnusantara.com jika ada pertanyaan tentang pesananmu."
+              "title": "Keranjang Anda",
+              "description": "Produk yang Anda tambahkan akan tampil di sini. Anda dapat mengubah jumlah atau menghapus produk sebelum melanjutkan checkout."
             }
           ]
         }
@@ -492,12 +456,8 @@ const PRESET = {
           "isRoot": true,
           "content": [
             {
-              "title": "Selesaikan Pesananmu",
-              "description": "Lengkapi data penerima dan pilih metode pembayaran. Total belanja akan dihitung sebelum kamu mengonfirmasi pesanan."
-            },
-            {
-              "title": "Konfirmasi dan Pengiriman",
-              "description": "Kami mengirim rincian pesanan ke email kamu setelah checkout. Pesanan diproses dalam 1–2 hari kerja lalu dikirim melalui kurir nasional."
+              "title": "Checkout",
+              "description": "Lengkapi nama penerima, alamat pengiriman, dan nomor telepon yang dapat dihubungi. Setelah pesanan diterima, kami akan mengonfirmasi total pembayaran dan waktu pengiriman."
             }
           ]
         },
@@ -524,17 +484,17 @@ const PRESET = {
     {
       "id": "content",
       "sheet": "content",
-      "endpoint": "https://script.google.com/macros/s/AKfycbzmMa1eLADZ-2xsHB_TWt8AwOwTKg7G6Lmn4nSI-5crVLtZ3YGcziTJ5S-IkjsZlAYRRg/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbwgwsUIKeotGYs09O6zpwBQXtkRSencnddvFKs1G09VmuFXf6dafi7_bsWUVe5CcnA1Uw/exec",
       "params": {
-        "apiKey": "CMSWtgcSWFmt-Cne59NoEWRApaQa3dVPEi0b"
+        "apiKey": "CMSa1D3B7t-gXpS8CsMrcRL5lg05gIT58vLX"
       }
     },
     {
       "id": "homepage",
       "sheet": "homepage",
-      "endpoint": "https://script.google.com/macros/s/AKfycbzmMa1eLADZ-2xsHB_TWt8AwOwTKg7G6Lmn4nSI-5crVLtZ3YGcziTJ5S-IkjsZlAYRRg/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbwgwsUIKeotGYs09O6zpwBQXtkRSencnddvFKs1G09VmuFXf6dafi7_bsWUVe5CcnA1Uw/exec",
       "params": {
-        "apiKey": "CMSWtgcSWFmt-Cne59NoEWRApaQa3dVPEi0b"
+        "apiKey": "CMSa1D3B7t-gXpS8CsMrcRL5lg05gIT58vLX"
       }
     }
   ],
@@ -557,7 +517,7 @@ const PRESET = {
         {}
       ]
     },
-    "generatedAt": "2026-12-17T23:58:21.540Z"
+    "generatedAt": "2026-12-18T00:17:19.293Z"
   }
 };
 
@@ -700,10 +660,10 @@ registry.register("product-card-grid", () => ({ path: "@aio-ui/product" }));
 registry.register("product-detail", () => ({ path: "@aio-ui/product" }));
 registry.register("section", () => ({ path: "@aio-ui/section" }));
 registry.register("table", () => ({ path: "@aio-ui/table" }));
-const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMSWtgcSWFmt-Cne59NoEWRApaQa3dVPEi0b"};
-const HOMEPAGE_SEED = {"prefix":"aio:kulitnusantara-com:0.3.4:2026-12-17T23:58:21.540Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMSWtgcSWFmt-Cne59NoEWRApaQa3dVPEi0b"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uid":"h-001","component":"menu","name":"menu"},{"uid":"h-002","name":"hero","content":"h-002-c001, h-002-c002, h-002-c003, h-002-c004, h-002-c005"},{"uid":"h-002-c001","name":"eyebrow","text":"Kerajinan Kulit Asli Nusantara"},{"uid":"h-002-c002","name":"title","text":"Kulit Asli, Buatan Tangan Pengrajin Lokal"},{"uid":"h-002-c003","name":"description","text":"Temukan dompet, sepatu, dan ikat pinggang kulit asli yang dikerjakan dengan teliti oleh pengrajin lokal. Setiap produk punya karakter, kuat dipakai sehari-hari, dan makin indah seiring waktu."},{"uid":"h-002-c004","name":"media"},{"uid":"h-002-c005","name":"actions","content":"h-002-c005-c001"},{"uid":"h-002-c005-c001","name":"action","text":"Lihat Koleksi"},{"uid":"h-003","name":"benefits","content":"h-003-c001, h-003-c002"},{"uid":"h-003-c001","name":"eyebrow","text":"Kenapa Kulit Nusantara"},{"uid":"h-003-c002","component":"carousel","name":"benefits","content":"h-003-c002-gc001, h-003-c002-gc002, h-003-c002-gc003, h-003-c002-gc004"},{"uid":"h-003-c002-gc001","component":"carousel","name":"Kulit Asli Pilihan","text":"Kami memilih kulit berkualitas dari penyamakan lokal agar produk awet, lentur, dan nyaman dipakai setiap hari."},{"uid":"h-003-c002-gc002","component":"carousel","name":"Buatan Tangan Pengrajin Lokal","text":"Setiap jahitan dikerjakan dengan tangan oleh pengrajin berpengalaman, sehingga tiap potong produk unik dan teliti."},{"uid":"h-003-c002-gc003","component":"carousel","name":"Desain Klasik dan Awet","text":"Model sederhana yang tidak lekang waktu, cocok untuk aktivitas harian maupun acara formal."},{"uid":"h-003-c002-gc004","component":"carousel","name":"Harga Adil untuk Semua","text":"Kami memberikan harga yang wajar bagi pembeli dan upah yang layak bagi pengrajin yang membuatnya."},{"uid":"h-004","name":"faq","content":"h-004-c001, h-004-c002"},{"uid":"h-004-c001","name":"title","text":"Pertanyaan yang Sering Diajukan"},{"uid":"h-004-c002","component":"accordion","name":"faq","content":"h-004-c002-gc001, h-004-c002-gc002, h-004-c002-gc003, h-004-c002-gc004, h-004-c002-gc005"},{"uid":"h-004-c002-gc001","component":"accordion","name":"Apakah semua produk terbuat dari kulit asli?","text":"Ya. Kami hanya menjual produk dari kulit asli yang dipilih langsung dari penyamakan lokal, bukan kulit sintetis."},{"uid":"h-004-c002-gc002","component":"accordion","name":"Berapa lama proses pengiriman?","text":"Pesanan diproses dalam 1–2 hari kerja, lalu dikirim melalui kurir nasional. Estimasi tiba 2–5 hari kerja tergantung lokasi penerima."},{"uid":"h-004-c002-gc003","component":"accordion","name":"Bagaimana cara merawat produk kulit?","text":"Cukup bersihkan dengan kain lembut dan hindari paparan air berlebih. Oleskan pelembab khusus kulit secara berkala agar tetap lentur dan tidak kering."},{"uid":"h-004-c002-gc004","component":"accordion","name":"Apakah bisa pesan ukuran khusus?","text":"Bisa. Untuk sepatu dan ikat pinggang, silakan hubungi kami di halo@kulitnusantara.com sebelum memesan agar ukurannya pas."},{"uid":"h-004-c002-gc005","component":"accordion","name":"Metode pembayaran apa yang tersedia?","text":"Anda dapat membayar melalui transfer bank atau pembayaran daring yang tersedia di halaman checkout."},{"uid":"h-005","name":"cta","content":"h-005-c001, h-005-c002, h-005-c003"},{"uid":"h-005-c001","name":"title","text":"Siap Memilih Kulit Asli Favoritmu?"},{"uid":"h-005-c002","name":"description","text":"Jelajahi koleksi dompet, sepatu, dan ikat pinggang kami, atau hubungi pengrajin kami untuk pertanyaan tentang bahan dan ukuran."},{"uid":"h-005-c003","name":"actions","content":"h-005-c003-c001"},{"uid":"h-005-c003-c001","name":"action","text":"Mulai Belanja"}],"fields":[{"title":"uid","type":"text"},{"title":"component","type":"text"},{"title":"name","type":"text"},{"title":"text","type":"textarea"},{"title":"imageUrl","type":"url"},{"title":"content","type":"textarea"},{"title":"timestamp","type":"text"}],"meta":{"totalItems":28,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
+const HOMEPAGE_QUERY = {"sheetName":"homepage","limit":100,"apiKey":"CMSa1D3B7t-gXpS8CsMrcRL5lg05gIT58vLX"};
+const HOMEPAGE_SEED = {"prefix":"aio:kulitnusantara-com:0.3.4:2026-12-18T00:17:19.293Z","ttlDays":1,"queries":[{"query":{"sheetName":"homepage","limit":100,"apiKey":"CMSa1D3B7t-gXpS8CsMrcRL5lg05gIT58vLX"},"envelope":{"success":true,"message":"Data retrieved successfully.","data":[{"uid":"h-001","component":"menu","name":"menu"},{"uid":"h-002","name":"hero","content":"h-002-c001, h-002-c002, h-002-c003, h-002-c004, h-002-c005"},{"uid":"h-002-c001","name":"eyebrow","text":"Kerajinan kulit asli - Bandung"},{"uid":"h-002-c002","name":"title","text":"Kerajinan Kulit Asli Buatan Pengrajin Lokal"},{"uid":"h-002-c003","name":"description","text":"Kulit Nusantara menghadirkan dompet, sepatu, dan ikat pinggang kulit asli yang dikerjakan dengan teliti oleh pengrajin Bandung. Bahan pilihan, jahitan kuat, dan karakter yang makin indah seiring waktu."},{"uid":"h-002-c004","name":"media"},{"uid":"h-002-c005","name":"actions","content":"h-002-c005-c001"},{"uid":"h-002-c005-c001","name":"action","text":"Belanja Sekarang"},{"uid":"h-003","name":"benefits","content":"h-003-c001, h-003-c002"},{"uid":"h-003-c001","name":"eyebrow","text":"Kenapa Kulit Nusantara"},{"uid":"h-003-c002","component":"carousel","name":"benefits","content":"h-003-c002-gc001, h-003-c002-gc002, h-003-c002-gc003, h-003-c002-gc004"},{"uid":"h-003-c002-gc001","component":"carousel","name":"Kulit Asli Pilihan","text":"Kami memakai kulit sapi asli dengan ketebalan dan tekstur yang dipilih satu per satu, bukan kulit sintetis."},{"uid":"h-003-c002-gc002","component":"carousel","name":"Buatan Pengrajin Lokal","text":"Setiap produk dikerjakan oleh pengrajin di Bandung dengan teknik turun-temurun dan jahitan tangan yang rapi."},{"uid":"h-003-c002-gc003","component":"carousel","name":"Dirancang untuk Sehari-hari","text":"Dompet, sepatu, dan ikat pinggang kami dibuat kuat, nyaman, dan fungsional tanpa mengikuti tren sesaat."},{"uid":"h-003-c002-gc004","component":"carousel","name":"Harga Wajar, Kualitas Terjaga","text":"Kami memangkas perantara agar Anda mendapat kulit asli berkualitas dengan harga yang adil bagi pengrajin."},{"uid":"h-004","name":"faq","content":"h-004-c001, h-004-c002"},{"uid":"h-004-c001","name":"title","text":"Pertanyaan yang Sering Diajukan"},{"uid":"h-004-c002","component":"accordion","name":"faq","content":"h-004-c002-gc001, h-004-c002-gc002, h-004-c002-gc003, h-004-c002-gc004, h-004-c002-gc005"},{"uid":"h-004-c002-gc001","component":"accordion","name":"Apakah semua produk menggunakan kulit asli?","text":"Ya. Kami hanya menjual produk berbahan kulit sapi asli. Kami memilih kulit dengan tekstur dan ketebalan yang sesuai untuk setiap jenis produk."},{"uid":"h-004-c002-gc002","component":"accordion","name":"Berapa lama pengiriman pesanan?","text":"Pesanan diproses dalam 1-2 hari kerja. Pengiriman dikirim dari Bandung ke seluruh Indonesia dan biasanya tiba dalam 2-5 hari kerja tergantung lokasi."},{"uid":"h-004-c002-gc003","component":"accordion","name":"Apakah bisa pesan dalam jumlah banyak?","text":"Bisa. Untuk pesanan keluarga, korporat, atau suvenir, hubungi kami melalui halo@kulitnusantara.com agar kami dapat menyesuaikan jumlah dan desain."},{"uid":"h-004-c002-gc004","component":"accordion","name":"Bagaimana cara merawat produk kulit?","text":"Cukup lap dengan kain lembut setelah dipakai dan oleskan pelembap kulit secara berkala. Jauhkan produk dari paparan air dan panas berlebih agar tetap awet."},{"uid":"h-004-c002-gc005","component":"accordion","name":"Apakah ukuran sepatu dan ikat pinggang bisa disesuaikan?","text":"Kami menyediakan beberapa ukuran standar. Untuk ukuran khusus, silakan hubungi kami dan pengrajin akan menyesuaikan dengan ukuran Anda."},{"uid":"h-005","name":"cta","content":"h-005-c001, h-005-c002, h-005-c003"},{"uid":"h-005-c001","name":"title","text":"Siap memiliki kulit asli buatan pengrajin lokal?"},{"uid":"h-005-c002","name":"description","text":"Kunjungi toko kami di Jl. Braga No. 14, Bandung, atau belanja online dan kami kirimkan ke seluruh Indonesia."},{"uid":"h-005-c003","name":"actions","content":"h-005-c003-c001"},{"uid":"h-005-c003-c001","name":"action","text":"Lihat Koleksi"}],"fields":[{"title":"uid","type":"text"},{"title":"component","type":"text"},{"title":"name","type":"text"},{"title":"text","type":"textarea"},{"title":"imageUrl","type":"url"},{"title":"content","type":"textarea"},{"title":"timestamp","type":"text"}],"meta":{"totalItems":28,"itemsPerPage":100,"currentPage":1,"totalPages":1,"links":{}}}}]};
 homepageSeed(HOMEPAGE_SEED);
-const CACHE_PREFIX = "aio:kulitnusantara-com:0.3.4:2026-12-17T23:58:21.540Z";
+const CACHE_PREFIX = "aio:kulitnusantara-com:0.3.4:2026-12-18T00:17:19.293Z";
 const httpService = new HttpService({ url: PRESET.data[0].endpoint, cacheEnabled: true, cachePrefix: CACHE_PREFIX, cacheTtlDays: 1, delay: 0 });
 
 const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
